@@ -1,0 +1,34 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Petstore API Test Suite" verbose="1">
+
+    <test name="Create Pet Tests">
+        <classes>
+            <class name="com.petstore.tests.CreatePetTest"/>
+        </classes>
+    </test>
+
+    <test name="Read Pet Tests">
+        <classes>
+            <class name="com.petstore.tests.ReadPetTest"/>
+        </classes>
+    </test>
+
+    <test name="Update Pet Tests">
+        <classes>
+            <class name="com.petstore.tests.UpdatePetTest"/>
+        </classes>
+    </test>
+
+    <test name="Delete Pet Tests">
+        <classes>
+            <class name="com.petstore.tests.DeletePetTest"/>
+        </classes>
+    </test>
+
+    <test name="Upload Image Tests">
+        <classes>
+            <class name="com.petstore.tests.UploadImageTest"/>
+        </classes>
+    </test>
+
+</suite>
